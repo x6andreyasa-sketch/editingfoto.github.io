@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Website Pribadi</title>
+
+  <style>
+    /* ===== WARNA PROFIL (SUDAH DITERAPKAN) ===== */
+    :root {
+      --dark: #0f172a;     /* background utama */
+      --mid: #1e293b;      /* card / about */
+      --accent: #38bdf8;   /* tombol & aksen */
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background-color: var(--dark);
+      color: #ffffff;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    /* HERO */
+    .hero {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    /* FOTO PROFIL */
+    .foto-profil {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      background-image: url("profil.jpg");
+      background-size: cover;
+      background-position: center;
+      border: 4px solid var(--accent);
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-size: 28px;
+      margin-bottom: 8px;
+    }
+
+    .hero p {
+      color: #cbd5f5;
+    }
+
+    /* ABOUT */
+    .about {
+      background: var(--mid);
+      margin-top: 50px;
+      padding: 30px;
+      border-radius: 14px;
+    }
+
+    .about h2 {
+      margin-bottom: 12px;
+    }
+
+    .about p {
+      color: #e5e7eb;
+    }
+
+    /* SOCIAL */
+    .social {
+      margin-top: 30px;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .social a {
+      text-decoration: none;
+      background: var(--accent);
+      padding: 12px 22px;
+      border-radius: 30px;
+      color: #0f172a;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .social a:hover {
+      opacity: 0.85;
+      transform: translateY(-2px);
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 60px;
+      font-size: 14px;
+      color: #94a3b8;
+    }
+
+    @media (max-width: 600px) {
+      .hero h1 {
+        font-size: 24px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+
+    <!-- BAGIAN 1 -->
+    <section class="hero">
+      <div class="foto-profil"></div>
+      <h1>Halo, Saya Andreyasa</h1>
+      <p>Editor Foto | Kreator Visual</p>
+    </section>
+
+    <!-- BAGIAN 2 -->
+    <section class="about">
+      <h2>Tentang Saya</h2>
+      <p>
+        Saya adalah editor foto yang fokus pada pengolahan visual agar terlihat lebih estetik,
+        bersih, dan profesional. Saya terbiasa mengerjakan retouch, manipulasi warna,
+        serta penyesuaian detail untuk berbagai kebutuhan konten.
+      </p>
+
+      <div class="social">
+        <a href="https://wa.me/qr/KZYEW2LHAJCII1" target="_blank">WhatsApp</a>
+        <a href="https://www.instagram.com/andromaax?igsh=aHl4Ym83dWg5bGtv" target="_blank">Instagram</a>
+      </div>
+    </section>
+
+    <footer>
+      © 2026 Website Pribadi
+    </footer>
+
+  </div>
+</body>
+</html>
